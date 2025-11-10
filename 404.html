@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/html5reset.css" />
+    <link rel="stylesheet" type="text/css" href="css/styles.css" />
+    <title>404 Error</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="skip">
+        <a href="#maincontent" class="skip">Skip to Main Content</a>
+      </div>
+      <div class="header_menu">
+        <div class="logo">
+          <img
+            src="images/UMSI_signature_marketing_no_U_white.png"
+            alt="UMSI Logo"
+          />
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resumes</a></li>
+            <li><a href="networking.html">Networking</a></li>
+            <li><a href="jobsearch.html">Job & Internship Search</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="maincontent">
+      <h1 class="oops">Oops!</h1>
+      <h2>We can't find the page you're looking for.</h2>
+      <section class="errorgrid">
+        <img
+          src="images\UMSI_signature_vertical_informal_solidblue.png"
+          alt="UMSI logo"
+        />
+        <div>
+          <h3>Error Code: 404</h3>
+          <p>Not sure what to do?</p>
+          <p>Try going back to the <a href="index.html">homepage.</a></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>
+        University of Michigan School of Information |
+        <a href="https://umich.instructure.com/courses/137916"
+          >UMSI Career Development Office</a
+        >
+        | Last Updated: <span id="year"></span>
+      </p>
+    </footer>
+  </body>
+  <script>
+    document.getElementById("year").innerHTML = new Date().getFullYear();
+  </script>
+</html>
